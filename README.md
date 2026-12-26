@@ -1,39 +1,13 @@
-# Hi, I'm Jhoni 👋
+## Jhoni Pereira
 
-🧑🏾‍💻 I'm currently working on a SaaS company.
+Senior Software Engineer based in Portugal (WET, UTC+0).
 
-💬 Ask me about JavaScript, React, PHP, Laravel, and GO.
+I build backend and full-stack products. Most of my work is in TypeScript and Node, with PHP and Laravel, integrations, and relational and non-relational databases.
 
-🚀 I'm looking forward to learning more about ML.
+I'm currently going deeper into applied AI engineering in TypeScript: agents, MCP and evals.
 
-📫 Reach me at: hi@jhonipereira.com
+Outside work, I build small personal apps.
 
-😄 Pronouns: He/Him
+**Stack:** TypeScript · Node.js · PHP · Laravel · React · PostgreSQL · MySQL · MongoDB
 
-⚡ Fun fact: Squirrels fail to recover up to 74 percent of the acorns they store (many of these are buried in the ground), this is “practically planting” baby trees.
-
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height=200 align="center" src="https://github-readme-stats-6qper408w-jhonipereira.vercel.app/api?username=jhonipereira&include_all_commits=true&theme=vue-dark&rank_icon=percentile" />
-</a>
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height=200 align="center" src="https://github-readme-stats-6qper408w-jhonipereira.vercel.app/api/top-langs/?username=jhonipereira&size_weight=0.5&count_weight=0.5&hide=html,css,scss,astro,javascript,blade&layout=donut&theme=vue-dark&include_all_commits=true&exclude_repo=github-readme-stats,movie-catalog-fe,vscode-generator-code,cypress,cypress-tester,hero-names,starwars-names,tinbird,dev-productivity,byndops-bynd-backend-php-assessment-b7aefb5812dd" />
-</a>
-
-
-[twitter]: https://twitter.com/Jhoni_Tech
-[linkedin]: https://www.linkedin.com/in/jhoni-pereira/
-
-<!--
-**jhonipereira/jhonipereira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/jhoni-pereira/)
