@@ -2,7 +2,7 @@
 
 Senior Software Engineer based in Portugal (WET, UTC+0).
 
-I build backend and full-stack products. Most of my work is in TypeScript and Node, with PHP and Laravel, integrations, and relational and non-relational databases.
+I build backend and full-stack products. Most of my work is in: TypeScript, Node, PHP, Laravel, Golang. Integrations, and relational and non-relational databases.
 
 I'm currently going deeper into applied AI engineering in TypeScript: agents, MCP and evals.
 
