@@ -1,6 +1,6 @@
 ## Jhoni Pereira
 
-Senior Software Engineer based in Portugal (WET, UTC+0).
+Senior Software Engineer based in Portugal.
 
 I build backend and full-stack products. Most of my work is in: TypeScript, Node, PHP, Laravel, Golang. Integrations, and relational and non-relational databases.
 
